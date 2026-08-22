@@ -1,0 +1,18 @@
+# Секреты — никогда не коммитить
+.env
+*.env
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# PyCharm
+.idea/
+
+# Прочее
+*.log
+seen.json
